@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "Frame & Pane",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "framepane_window_wrench": {
+      "textures": "textures/items/framepane_window_wrench"
+    }
+  }
+}

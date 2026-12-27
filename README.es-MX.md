@@ -1,46 +1,37 @@
 # Frame & Pane
 
-**Frame & Pane** es un add-on para Minecraft Bedrock que agrega marcos de ventana funcionales y abribles fabricados con 57 materiales de construcción. Cada marco puede recibir un panel de cristal transparente o de cualquiera de los 16 colores sin requerir un bloque distinto para cada color.
+**Frame & Pane** es un add-on para Minecraft Bedrock con ventanas funcionales en **63 materiales**, marcos que se abren y paneles de cristal transparente o tintado que se pueden instalar, cambiar y retirar.
+
+## Versiones disponibles
+
+- **v2.0.0 — Compatibilidad:** conserva los 114 identificadores heredados de ventanas verticales de versiones anteriores. Utilízala en mundos existentes que todavía puedan contener esos bloques.
+- **v2.0.1 — Optimizada:** elimina esos 114 identificadores heredados y el código dedicado a ellos. Utilízala en mundos nuevos o después de sustituir las ventanas verticales antiguas por las ventanas unificadas actuales.
+
+**Aviso de migración:** no instales v2.0.1 en un mundo que aún tenga ventanas verticales heredadas. Primero instala v2.0.0, reemplaza los bloques antiguos, haz una copia de seguridad del mundo y después cambia a v2.0.1. Los jugadores nuevos pueden instalar v2.0.1 directamente.
 
 ## Características
 
-- 228 bloques de ventana funcionales.
-- 57 materiales de marco.
-- Cuatro diseños por material:
-  - Ventana horizontal.
-  - Ventana horizontal de cuatro paneles.
-  - Ventana vertical.
-  - Ventana vertical de cuatro paneles.
-- Ventanas horizontales emparejadas y columnas verticales sincronizadas.
-- Bisagras, manijas y conexiones verticales automáticas.
-- Cristal transparente y los 16 colores de cristal tintado.
-- Paneles reemplazables y retirables, con devolución del cristal anterior en Supervivencia.
-- Una receta de cortapiedra para cada marco.
-- Traducciones en inglés y español mexicano.
+- 240 definiciones de bloques en v2.0.0 y 126 en v2.0.1.
+- Ventanas normales y seccionadas, con distribución vertical unificada.
+- Emparejamiento horizontal automático y columnas verticales sincronizadas.
+- Llave inglesa de cobre con modos automático, conectado sin transformación e independiente para ventanas seccionadas; las normales alternan entre automático e independiente.
+- Cristal transparente y los 16 colores tintados; los paneles se instalan, reemplazan y retiran, con devolución de objetos en Supervivencia.
+- 63 materiales, recetas de cortapiedra, detección de agua y colisiones revisadas.
+- Siete idiomas: inglés estadounidense y británico, español mexicano y español, francés, alemán y portugués brasileño.
 
 ## Requisitos
 
-- Minecraft Bedrock Edition **1.26.30 o posterior**.
-- Deben estar activos el paquete de comportamiento y el paquete de recursos incluidos.
+Minecraft Bedrock Edition **1.26.70 o posterior**. Activa ambos paquetes incluidos. No requiere otros add-ons.
 
-No requiere ningún otro add-on.
+## Compilar y validar
 
-## Uso
+```bash
+python tools/validate.py
+python tools/build.py
+```
 
-- Interactúa con una ventana con la mano vacía para abrirla o cerrarla.
-- Usa un panel de cristal sobre el marco para instalarlo.
-- Usa otro color para reemplazar el panel actual.
-- Agáchate e interactúa con la mano vacía para retirar el cristal.
-- Al romper la ventana también se recupera el panel instalado.
-
-## Nota técnica
-
-El marco es un bloque personalizado. El cristal instalado se representa mediante una entidad visual interna y ligera, sin IA, colisión, gravedad ni daño. Los comandos que eliminan indiscriminadamente todas las entidades, como `/kill @e`, también eliminan esas entidades visuales.
+El script genera los paquetes v2.0.0 y v2.0.1.
 
 ## Créditos y licencia
 
-Creado por **AresgettaYT**.
-
-Inspirado en el concepto de ventanas de [Aesthetic Windows](https://github.com/Alminoris/AestheticWindows), creado por Alminoris y publicado bajo CC0 1.0 Universal. Frame & Pane es una implementación independiente para Minecraft Bedrock.
-
-Frame & Pane se distribuye bajo la [Licencia MIT](LICENSE). Consulta [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) para los reconocimientos de terceros.
+Creado por **AresgettaYT**. Inspirado en el concepto de ventanas de [Aesthetic Windows](https://github.com/Alminoris/AestheticWindows), de Alminoris, publicado bajo CC0 1.0 Universal. Frame & Pane es una implementación independiente para Bedrock. Licencia MIT; consulta [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

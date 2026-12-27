@@ -683,5 +683,41 @@
   },
   "framepane:cinnabar_bricks_vertical_fourpane_window": {
     "sound": "stone"
+  },
+  "framepane:poplar_window": {
+    "sound": "wood"
+  },
+  "framepane:poplar_fourpane_window": {
+    "sound": "wood"
+  },
+  "framepane:snow_bricks_window": {
+    "sound": "snow"
+  },
+  "framepane:snow_bricks_fourpane_window": {
+    "sound": "snow"
+  },
+  "framepane:packed_ice_bricks_window": {
+    "sound": "packed_ice"
+  },
+  "framepane:packed_ice_bricks_fourpane_window": {
+    "sound": "packed_ice"
+  },
+  "framepane:polished_calcite_window": {
+    "sound": "calcite"
+  },
+  "framepane:polished_calcite_fourpane_window": {
+    "sound": "calcite"
+  },
+  "framepane:polished_calcite_bricks_window": {
+    "sound": "calcite"
+  },
+  "framepane:polished_calcite_bricks_fourpane_window": {
+    "sound": "calcite"
+  },
+  "framepane:resin_bricks_window": {
+    "sound": "resin_brick"
+  },
+  "framepane:resin_bricks_fourpane_window": {
+    "sound": "resin_brick"
   }
 }

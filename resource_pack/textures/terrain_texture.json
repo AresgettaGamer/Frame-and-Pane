@@ -351,6 +351,42 @@
     },
     "framepane_cinnabar_bricks_handle": {
       "textures": "textures/blocks/cinnabar_bricks"
+    },
+    "framepane_poplar_frame": {
+      "textures": "textures/blocks/stripped_poplar_log_side"
+    },
+    "framepane_poplar_handle": {
+      "textures": "textures/blocks/poplar_log_side"
+    },
+    "framepane_snow_bricks_frame": {
+      "textures": "textures/blocks/snow_bricks"
+    },
+    "framepane_snow_bricks_handle": {
+      "textures": "textures/blocks/snow_bricks"
+    },
+    "framepane_packed_ice_bricks_frame": {
+      "textures": "textures/blocks/packed_ice_bricks"
+    },
+    "framepane_packed_ice_bricks_handle": {
+      "textures": "textures/blocks/packed_ice_bricks"
+    },
+    "framepane_polished_calcite_frame": {
+      "textures": "textures/blocks/polished_calcite"
+    },
+    "framepane_polished_calcite_handle": {
+      "textures": "textures/blocks/polished_calcite"
+    },
+    "framepane_polished_calcite_bricks_frame": {
+      "textures": "textures/blocks/polished_calcite_bricks"
+    },
+    "framepane_polished_calcite_bricks_handle": {
+      "textures": "textures/blocks/polished_calcite_bricks"
+    },
+    "framepane_resin_bricks_frame": {
+      "textures": "textures/blocks/resin_bricks"
+    },
+    "framepane_resin_bricks_handle": {
+      "textures": "textures/blocks/resin_bricks"
     }
   }
 }

@@ -1,15 +1,13 @@
-# Frame & Pane — Release v1.0.0
+# Frame & Pane — v2.0.0 / v2.0.1
 
-## Release status
+## v2.0.0 — Compatibility release
+- Promotes the finalized v1.0.17 feature set to the 2.0.0 major release.
+- Updates pack/module version metadata only; gameplay content remains unchanged.
+- Retains 114 legacy vertical block identifiers for existing worlds.
 
-- Promoted from Beta v0.10.1 after stable in-game validation.
-- 228 functional window-frame blocks across 57 materials and four frame layouts.
-- Clear and 16 colored glass panels can be inserted and removed universally.
-- Panel visuals use lightweight persistent entities without AI, collision, gravity, or damage.
-- Horizontal and vertical opening, hinges, handles, stacking connections, waterlogging, drops, and stonecutter recipes retained.
-- Added localized visual entity name: **Glass Panel / Panel de Cristal**.
-- Added MIT license and third-party acknowledgement for Aesthetic Windows (CC0 1.0 Universal).
+## v2.0.1 — Optimized release
+- Removes the 114 legacy vertical block definitions and legacy-only script paths.
+- Keeps unified window blocks, vertical layout handling, model geometries, textures, panel visuals, recipes, materials, translations and gameplay features.
+- Intended for new worlds or worlds migrated using v2.0.0.
 
-## Known behavior
-
-Commands that indiscriminately remove all entities, such as `/kill @e`, also remove active visual glass-panel entities. Normal gameplay, chunk loading, and tested server operation remain stable.
+**Migration:** use v2.0.0 while legacy vertical blocks remain. Replace them before switching to v2.0.1.

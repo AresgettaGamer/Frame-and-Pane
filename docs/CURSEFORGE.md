@@ -1,106 +1,63 @@
-# CurseForge publishing information
+# CurseForge publishing sheet — Frame & Pane v2.0.x
 
-## Project
+## Existing project page to update
 
-**Game:** Minecraft Bedrock
+The current CurseForge listing still shows the previous v1.0.1 file, Minecraft game version 26.30, and a 57-material summary. Update its summary, supported game version, main file and description to the v2.0.x information below. The project already has the Vanilla+, Miscellaneous, Survival and Simplistic categories.
 
-**Class:** Addons
+## Project metadata
+- Game: Minecraft Bedrock
+- Project type: Addons
+- Project name: Frame & Pane
+- Slug: frame-pane
+- License: MIT
+- Minimum game version: 1.26.70
+- Dependencies: None
 
-**Project name:** Frame & Pane
+## Summary
+Functional, openable window frames in 63 building materials with removable clear and colored glass panels. Includes a compatibility release and an optimized release for new or migrated worlds.
 
-**Suggested slug:** `frame-and-pane`
-
-**Summary:** Functional, openable window frames in 57 materials with removable clear and colored glass panels for Minecraft Bedrock.
-
-**Main category:** Vanilla+
-
-**Additional categories:** Survival, Simplistic, Miscellaneous
-
-**License:** MIT License
-
-**Allow comments:** Yes
-
-**Experimental project:** No
-
-**Third-party distribution:** Enabled, if you want mirrors and third-party launchers to access the project through CurseForge's API.
-
-## Description
+## Description (ready to paste)
 
 # Frame & Pane
 
-Frame & Pane expands Minecraft Bedrock building with functional window frames that can open, connect, and accept interchangeable glass panels.
+Give your Minecraft Bedrock builds functional windows. Frame & Pane adds openable window frames in 63 building materials, with interchangeable clear and colored glass panels.
 
-## Main features
+### Features
+- **63 building materials** for window frames.
+- Normal and four-section window designs, including unified vertical layouts.
+- Horizontal windows connect and open as mirrored pairs; vertical columns synchronize automatically.
+- A **Copper Wrench** changes connection behavior: automatic, connected without layout transformation, or independent (available modes depend on window family).
+- Insert clear glass or any of the **16 stained-glass colors**.
+- Replace or remove panels without breaking the frame; the previous panel is returned in Survival.
+- Stonecutter recipes, water detection and finalized collision behavior.
+- English (US/UK), Spanish (Mexico/Spain), French, German and Brazilian Portuguese localization.
 
-- **228 functional window blocks** across **57 materials**.
-- Four layouts for every material: horizontal, horizontal four-pane, vertical, and vertical four-pane.
-- Windows open and close with an empty-hand interaction.
-- Adjacent horizontal windows form mirrored pairs and open together.
-- Stacked vertical windows automatically connect, align their handles, and open as one column.
-- Insert clear glass or any of the **16 stained-glass colors** directly into any frame.
-- Replace or remove panels without destroying the frame.
-- Survival-friendly stonecutter recipes for every window.
-- English and Mexican Spanish translations.
-- Designed for multiplayer and normal survival building.
+### Choose the correct download
 
-## Crafting and usage
+**v2.0.0 — Compatibility release:** choose this for an existing world that may still contain vertical windows from previous releases. It retains the **114 legacy vertical block identifiers**.
 
-Place a supported building material in a stonecutter to craft any of its four window layouts.
+**v2.0.1 — Optimized release (recommended for new worlds):** choose this for a new world or after replacing every legacy vertical window with the current unified window blocks. It removes the 114 legacy identifiers and their legacy-only handling.
 
+**Migration warning:** Do not use v2.0.1 in a world that still contains legacy vertical windows. Those identifiers are not registered in v2.0.1. Install v2.0.0 first, replace the old vertical windows, make a backup, and then switch to v2.0.1. New players can use v2.0.1 directly.
+
+### How to use
 - Interact with an empty hand to open or close a window.
-- Use a glass pane or stained-glass pane on the frame to install it.
-- Use a different pane to replace the current panel.
-- Sneak and interact with an empty hand to remove the panel.
-- Breaking the window returns its installed panel.
+- Use a glass pane or stained-glass pane on a frame to install or replace a panel.
+- Sneak and interact with an empty hand to remove a panel.
+- Use the Copper Wrench on a frame to cycle its connection mode.
+- Craft window frames using the stonecutter.
 
-## Requirements
+### Requirements
+Minecraft Bedrock Edition **1.26.70 or newer**. Activate both the included Behavior Pack and Resource Pack. No other add-on is required.
 
-- Minecraft Bedrock Edition 1.26.30 or newer.
-- Activate both the included Behavior Pack and Resource Pack.
-- No other add-on is required.
+### Credits and license
+Created by **AresgettaYT**. Inspired by [Aesthetic Windows](https://github.com/Alminoris/AestheticWindows), created by Alminoris and released under CC0 1.0 Universal. Frame & Pane is an independent Bedrock implementation. MIT License. Source: https://github.com/AresgettaGamer/Frame-and-Pane
 
-## Technical note
+### Upload names
+- `Frame_and_Pane_v2.0.0.mcaddon` — `Frame & Pane v2.0.0 — Compatibility`
+- `Frame_and_Pane_v2.0.1.mcaddon` — `Frame & Pane v2.0.1 — Optimized`
 
-Glass panels use lightweight internal visual entities with no AI, collision, gravity, or damage. Commands that indiscriminately remove every entity, such as `/kill @e`, also remove active panel visuals.
+Keep the migration warning in the main project description and the v2.0.1 file changelog. Publish as Release only after final in-game testing.
 
-## Credits
-
-Created by **AresgettaYT**.
-
-Frame & Pane was inspired by the window concept of **Aesthetic Windows**, created by Alminoris and released under **CC0 1.0 Universal**:
-
-https://github.com/Alminoris/AestheticWindows
-
-Frame & Pane is an independent Minecraft Bedrock implementation with its own identifiers, scripts, recipes, geometry handling, translations, and universal insertable-panel system.
-
-## License
-
-Frame & Pane is open source under the **MIT License**. Source code is available through the project's GitHub link.
-
-## File information
-
-**Upload file:** `Frame_and_Pane_v1.0.0.mcaddon`
-
-**Display name:** Frame & Pane v1.0.0
-
-**Release type:** Release
-
-**Supported game version:** 26.30. Add later 26.x versions only after testing them.
-
-**Dependencies / related projects:** None required.
-
-## v1.0.0 changelog
-
-# Frame & Pane v1.0.0
-
-- First stable public release.
-- Added 228 functional window-frame blocks across 57 materials.
-- Added four window layouts per material.
-- Added synchronized horizontal pairs and connected vertical columns.
-- Added universal clear and colored glass-panel installation.
-- Added all 16 stained-glass colors.
-- Added panel replacement, removal, and Survival item returns.
-- Added stonecutter recipes for every window.
-- Added English and Mexican Spanish localization.
-- Added multiplayer-tested scripted interactions.
-- Added MIT licensing and acknowledgement for Aesthetic Windows (CC0 1.0 Universal).
+## Suggested gallery screenshots
+Capture real Bedrock screenshots at 1920×1080 (16:9): (1) hero house facade with varied frames; (2) open/closed comparison; (3) clear + 16 dyed glass colors; (4) material lineup across multiple readable images; (5) automatic/connected/independent modes; (6) stacked vertical column; (7) Copper Wrench close-up; (8) optional no-glass/open-collision example. Use consistent FOV and lighting; avoid chat/debug overlays and do not use mockups in place of in-game screenshots. The archive includes the existing 512×512 pack icon.
