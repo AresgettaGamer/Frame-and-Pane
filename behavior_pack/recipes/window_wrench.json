@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "framepane:window_wrench"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "c.c",
+      ".c.",
+      ".c."
+    ],
+    "key": {
+      "c": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "item": "framepane:window_wrench",
+      "count": 1
+    }
+  }
+}
