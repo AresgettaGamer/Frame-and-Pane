@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "framepane:window_wrench",
+      "menu_category": {
+        "category": "equipment",
+        "group": "framepane:group_tools"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:icon": {
+        "textures": {
+          "default": "framepane_window_wrench"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "item.framepane:window_wrench.name"
+      },
+      "framepane:toggle_window_connections": {}
+    }
+  }
+}
