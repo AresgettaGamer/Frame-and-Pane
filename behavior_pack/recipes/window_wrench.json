@@ -8,9 +8,9 @@
       "crafting_table"
     ],
     "pattern": [
-      "c.c",
-      ".c.",
-      ".c."
+      "c c",
+      " c ",
+      " c "
     ],
     "key": {
       "c": {
@@ -20,6 +20,11 @@
     "result": {
       "item": "framepane:window_wrench",
       "count": 1
-    }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:copper_ingot"
+      }
+    ]
   }
 }
