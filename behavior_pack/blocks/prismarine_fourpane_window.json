@@ -15,6 +15,21 @@
         "framepane:has_panel": [
           false,
           true
+        ],
+        "framepane:vertical_layout": [
+          "horizontal",
+          "none_center",
+          "up_none",
+          "up_seam",
+          "down_none",
+          "both_none",
+          "both_center",
+          "both_seam"
+        ],
+        "framepane:connection_mode": [
+          "auto",
+          "independent",
+          "connected"
         ]
       },
       "traits": {
@@ -51,6 +66,12 @@
           "render_method": "alpha_test",
           "ambient_occlusion": 0.0,
           "face_dimming": false
+        },
+        "blank": {
+          "texture": "framepane_blank",
+          "render_method": "alpha_test",
+          "ambient_occlusion": 0.0,
+          "face_dimming": false
         }
       },
       "minecraft:item_visual": {
@@ -70,6 +91,12 @@
             "face_dimming": true
           },
           "glass": {
+            "texture": "framepane_blank",
+            "render_method": "alpha_test",
+            "ambient_occlusion": 0.0,
+            "face_dimming": false
+          },
+          "blank": {
             "texture": "framepane_blank",
             "render_method": "alpha_test",
             "ambient_occlusion": 0.0,
@@ -163,7 +190,7 @@
     },
     "permutations": [
       {
-        "condition": "q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false",
+        "condition": "q.block_state('framepane:vertical_layout') == 'horizontal' && (q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false)",
         "components": {
           "minecraft:geometry": "geometry.framepane.oak_fourpane_window.left.closed",
           "minecraft:collision_box": {
@@ -181,7 +208,7 @@
         }
       },
       {
-        "condition": "q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true",
+        "condition": "q.block_state('framepane:vertical_layout') == 'horizontal' && (q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true)",
         "components": {
           "minecraft:geometry": "geometry.framepane.oak_fourpane_window.left.open",
           "minecraft:collision_box": [
@@ -237,7 +264,7 @@
         }
       },
       {
-        "condition": "q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false",
+        "condition": "q.block_state('framepane:vertical_layout') == 'horizontal' && (q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false)",
         "components": {
           "minecraft:geometry": "geometry.framepane.oak_fourpane_window.right.closed",
           "minecraft:collision_box": {
@@ -255,7 +282,7 @@
         }
       },
       {
-        "condition": "q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true",
+        "condition": "q.block_state('framepane:vertical_layout') == 'horizontal' && (q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true)",
         "components": {
           "minecraft:geometry": "geometry.framepane.oak_fourpane_window.right.open",
           "minecraft:collision_box": [
@@ -359,7 +386,7 @@
         }
       },
       {
-        "condition": "q.block_state('framepane:has_panel') == false",
+        "condition": "q.block_state('framepane:vertical_layout') == 'horizontal' && (q.block_state('framepane:has_panel') == false)",
         "components": {
           "minecraft:collision_box": [
             {
@@ -411,6 +438,2075 @@
               ]
             }
           ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'none_center' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.none.left.closed.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'none_center' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.none.left.open.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'none_center' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.none.right.closed.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'none_center' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.none.right.open.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.left.closed.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.left.closed.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.left.open.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.left.open.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.right.closed.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.right.closed.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.right.open.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.up.right.open.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.down.left.closed.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.down.left.open.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.down.right.closed.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.down.right.open.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.left.closed.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.left.closed.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.left.closed.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.left.open.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.left.open.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.left.open.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.right.closed.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.right.closed.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.right.closed.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.right.open.center",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.right.open.none",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "(q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true) && q.block_state('framepane:connection_mode') != 'connected'",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.oak_vertical_fourpane_window.both.right.open.seam",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:has_panel') == false && q.block_state('framepane:vertical_layout') == 'none_center'",
+        "components": {
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:has_panel') == false && (q.block_state('framepane:vertical_layout') == 'up_none' || q.block_state('framepane:vertical_layout') == 'up_seam')",
+        "components": {
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:has_panel') == false && q.block_state('framepane:vertical_layout') == 'down_none'",
+        "components": {
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:has_panel') == false && (q.block_state('framepane:vertical_layout') == 'both_none' || q.block_state('framepane:vertical_layout') == 'both_center' || q.block_state('framepane:vertical_layout') == 'both_seam')",
+        "components": {
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_none.left.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_none.left.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_none.right.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_none.right.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_seam.left.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_seam.left.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_seam.right.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'up_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.up_seam.right.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                0,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.down_none.left.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.down_none.left.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.down_none.right.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'down_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.down_none.right.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                15,
+                -1.5
+              ],
+              "size": [
+                14,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_none.left.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_none.left.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_none.right.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_none' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_none.right.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_center.left.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_center.left.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_center.right.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_center' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_center.right.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_seam.left.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'left' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_seam.left.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_seam.right.closed"
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:connection_mode') == 'connected' && q.block_state('framepane:vertical_layout') == 'both_seam' && q.block_state('framepane:hinge') == 'right' && q.block_state('framepane:open') == true",
+        "components": {
+          "minecraft:geometry": "geometry.framepane.sectioned_connected.both_seam.right.open",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            },
+            {
+              "origin": [
+                7,
+                0,
+                -1.5
+              ],
+              "size": [
+                1,
+                16,
+                3
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "condition": "q.block_state('framepane:has_panel') == false && q.block_state('framepane:open') == false",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -1.5
+            ],
+            "size": [
+              16,
+              16,
+              3
+            ]
+          }
         }
       }
     ]
